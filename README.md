@@ -1,4 +1,4 @@
-# CodeAlpha_HangmanGame
+# CodeAlpha_HangmanGame TASK-1
 A Python Hangman Game developed as a part of my CodeAlpha Python Programming Internship
 ## Project Demo
 
